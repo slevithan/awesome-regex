@@ -291,6 +291,7 @@ Contributions are welcome. Add links through pull requests ([guidelines](CONTRIB
 - [regex.rip](https://regex.rip/) - Test a regex for ReDoS vulnerability.
 - [recheck](https://github.com/makenowjust-labs/recheck) \[[*home*](https://makenowjust-labs.github.io/recheck/)] - JavaScript and Scala library for detecting ReDoS vulnerability. Can be used as an ESLint plugin.
 - [vuln-regex-detector](https://github.com/davisjam/vuln-regex-detector) - Perl library for detecting ReDoS vulnerability.
+- [money-regex-nlp-mcp](https://github.com/mheci/money-regex-nlp-mcp) - JavaScript AST ReDoS catastrophic-backtracking detector and safe regex tester exposed as an MCP server and edge API.
 
 ⚠️ These tools have limitations on supported syntax.
 
