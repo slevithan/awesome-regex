@@ -91,6 +91,7 @@ Contributions are welcome. Add links through pull requests ([guidelines](CONTRIB
 **By flavor**
 
 - fancy-regex (Rust library): [fancy-regex playground](https://fancy-regex.github.io/fancy-regex/) \[[*GitHub*](https://github.com/fancy-regex/fancy-regex/tree/main/playground)].
+- ICU: [VeloUtils](https://veloutils.app) (macOS, free) - Colors each capture group and marks it in every match.
 - JavaScript: [RegViz](http://regviz.org/).
 - .NET: [Regex Storm](http://regexstorm.net/tester) \[[*GitHub*](https://github.com/lonekorean/regex-storm)].
 - PCRE: [PHP Live Regex](https://www.phpliveregex.com/).
