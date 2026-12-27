@@ -92,6 +92,7 @@ Contributions are welcome. Add links through pull requests ([guidelines](CONTRIB
 
 - fancy-regex (Rust library): [fancy-regex playground](https://fancy-regex.github.io/fancy-regex/) \[[*GitHub*](https://github.com/fancy-regex/fancy-regex/tree/main/playground)].
 - JavaScript: [RegViz](http://regviz.org/).
+- JavaScript: [Coldwast Regex Tester](https://coldwa.st/regex-tester.html) - Browser-based tester with live matches and capture groups.
 - .NET: [Regex Storm](http://regexstorm.net/tester) \[[*GitHub*](https://github.com/lonekorean/regex-storm)].
 - PCRE: [PHP Live Regex](https://www.phpliveregex.com/).
 - Python: [Pythex](https://pythex.org/).
