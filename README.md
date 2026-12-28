@@ -113,6 +113,8 @@ Contributions are welcome. Add links through pull requests ([guidelines](CONTRIB
 - [ChatGPT](https://chat.openai.com/) and other LLMs - Ex: *"create a regex that matches `X` and explain it step by step"*.
 - [RegexMagic](https://www.regexmagic.com/) (Windows, $40) - Generate regexes using samples and rules.
   - Flavors: Emulates hundreds of flavors/versions.
+- [RegexEasy](https://regexeasy.app/) (web, free tier, $19 lifetime) - Describe the pattern in plain English, get a regex with every token explained, and see the match highlighted live against your own text. Also explains an existing regex back to plain English.
+  - Flavor: JavaScript.
 
 <details>
   <summary>✳️ <b>Notable mentions</b></summary>
