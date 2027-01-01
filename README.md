@@ -62,8 +62,10 @@ Contributions are welcome. Add links through pull requests ([guidelines](CONTRIB
 *For building, testing, and playing with regexes.*
 
 - [regex101](https://regex101.com/) - **Best free and best web-based tester**.
-  - Flavors: Java, JavaScript, .NET, PCRE, RE2, Rust, and emulates Python.
-  - Includes regex debugger (PCRE only).
+  - Flavors: Go (RE2), Java, JavaScript, .NET, PCRE2, PCRE (legacy), POSIX BRE/ERE, Python (`re`), Rust (`regex`).
+  - Includes live explanations, unit tests, code generation, flavor conversion, text pipelines, and a visual PCRE2 debugger.
+  - Pro adds an AI assistant for writing, explaining, and debugging regexes, interactive railroad diagrams, and benchmarks.
+  - Also available as an [offline desktop app](https://docs.regex101.com/application/desktop-tabs/) for macOS, Windows, and Linux (Pro).
 - [RegexBuddy](https://www.regexbuddy.com/) (Windows, $40) - **Best tester**.
   - Flavors: Emulates hundreds of flavors/versions, with deep knowledge of differences.
   - Includes regex debugger.
